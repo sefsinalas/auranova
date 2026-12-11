@@ -1,7 +1,9 @@
 # AuraNova Ventures
 
-Sitio estático de AuraNova Ventures. Abrí `index.html` en un navegador o serví esta carpeta con cualquier servidor estático.
+Static website for AuraNova Ventures. Open `index.html` in a browser or serve this directory with any static HTTP server.
 
-## Publicar en Netlify
+## Deploy with Netlify
 
-Conectá este repositorio a Netlify. No requiere comando de build; dejá el directorio de publicación como `.`. El formulario de contacto usa Netlify Forms y se activa después del primer deploy. Configurá las notificaciones del formulario en Netlify para recibir las consultas por email.
+Connect this repository to Netlify. Leave the build command empty and set the publish directory to `.`. The contact form uses Netlify Forms and is detected on the first deploy. Configure form notifications in Netlify to receive inquiries by email.
+
+The hero artwork in `assets/hero-sculpture.jpg` was generated for this site. The interface and workflow graphics are illustrative concepts, not client work.
